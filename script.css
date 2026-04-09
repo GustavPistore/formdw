@@ -1,0 +1,53 @@
+function gerar() {
+    const nome = document.getElementById("nome").value;
+    const data = document.getElementById("data").value;
+    const cpf = document.getElementById("cpf").value;
+    const email = document.getElementById("email").value;
+    const image = document.getElementById("image")
+    const foto = image.files[0]
+
+    const cracha = document.getElementById("cracha");
+
+    cracha.innerHTML = "";
+
+    const crachaa = document.createElement("div");
+    crachaa.classList.add("cracha");
+
+    const nomecr = document.createElement("p");
+    nomecr.innerText = "Nome: " + nome;
+
+    const datacr = document.createElement("p");
+    datacr.innerText = "Data: " + data;
+
+    const cpfcr = document.createElement("p");
+    cpfcr.innerText = "Profissão: " + cpf;
+
+    const emailcr = document.createElement("p");
+    emailcr.innerText = "Email: " + email;
+
+    const fotocr = document.createElement("img");
+    fotocr.src = URL.createObjectURL(foto);
+    const crachaaa = document.createElement("div")
+    crachaaa.classList.add('sim')
+    fotocr.style.width = "100px";
+    fotocr.style.height = "100px";
+
+    crachaa.appendChild(fotocr)
+    crachaaa.appendChild(nomecr);
+    crachaaa.appendChild(datacr);
+    crachaaa.appendChild(cpfcr);
+    crachaaa.appendChild(emailcr);
+    crachaa.appendChild(crachaaa)
+
+
+
+    cracha.appendChild(crachaa);
+
+
+}
+
+function remover() {
+    const cracha = document.getElementById("cracha");
+    cracha.innerHTML = "";
+    cracha.classList.remove("cracha");
+}   
